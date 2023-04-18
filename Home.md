@@ -1,0 +1,1 @@
+Welcome to the AnalyticsGate Documentation Page.
