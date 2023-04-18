@@ -7,8 +7,6 @@
 * Windows 8.1 - Windows 11 
 * MS Office 2013 - MS Office 2022
 
----
-**NOTE**
-
-Windows 64 bit versions are significantly better for performance and stability.
----
+>**NOTE**
+>
+>Windows 64 bit versions are significantly better for performance and stability.
