@@ -1,7 +1,7 @@
 ### I get the following error message during installation. How can I fix this?
 
 <p align=center>
-  <img src="https://github.com/AnalyticsGate/AGR-OnPrem-Setups/blob/main/images/NETRuntimeError.png" alt="AnalyticsGate Reporting">
+  <img src="https://github.com/AnalyticsGate/AGE-AddIn-Setups/blob/main/images/StartError.png" alt="AnalyticsGate Error">
 </p>
 
 This error can be caused by different influences.
@@ -19,6 +19,11 @@ Open the Registry Editor and go to the following key.
 
 > **Attention:** Do not delete entries with "OPEN", only "OPEN1"!
 
+<p align=center>
+  <img src="https://github.com/AnalyticsGate/AGE-AddIn-Setups/blob/main/images/ExcelErrorOptions.png" alt="AnalyticsGate Error">
+</p>
+
+
 ### 2. solution approach
 
 - The administration has configured stricter ASR rules for MS Office.
@@ -28,3 +33,10 @@ Open the Registry Editor and go to the following key.
 
 [ASR-Rules / Link to Microsoft](https://learn.microsoft.com/en-us/microsoft-365/security/defender-endpoint/attack-surface-reduction-rules-reference?view=o365-worldwide#asr-rule-to-guid-matrix)
 
+<p align=center>
+  <img src="https://github.com/AnalyticsGate/AGE-AddIn-Setups/blob/main/images/ASR_Rules1.png" alt="AnalyticsGate Error">
+</p>
+
+<p align=center>
+  <img src="https://github.com/AnalyticsGate/AGE-AddIn-Setups/blob/main/images/ASR_Rules2.png" alt="AnalyticsGate Error">
+</p>
