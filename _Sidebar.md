@@ -14,5 +14,5 @@
 
 ### FAQ
 
-* [Browser will not start](https://github.com/AnalyticsGate/AGE-AddIn-Setups/wiki/Plugin-start-with-an-Error)
-* [Excel plugin starts with an error](https://github.com/AnalyticsGate/AGE-AddIn-Setups/wiki/Plugin-Browser-Errors)
+* [Excel plugin starts with an error](https://github.com/AnalyticsGate/AGE-AddIn-Setups/wiki/Plugin-start-with-an-Error)
+* [Browser will not start](https://github.com/AnalyticsGate/AGE-AddIn-Setups/wiki/Plugin-Browser-Errors)
