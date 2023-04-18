@@ -14,5 +14,5 @@
 
 ### FAQ
 
-* [The browser will not start](https://github.com/AnalyticsGate/AGR-OnPrem-Setups/wiki/Windows-Install-Errors)
-* [The Excel plugin starts with an error](https://github.com/AnalyticsGate/AGR-OnPrem-Setups/wiki/Windows-Install-Errors)
+* [Browser will not start](https://github.com/AnalyticsGate/AGR-OnPrem-Setups/wiki/Windows-Install-Errors)
+* [Excel plugin starts with an error](https://github.com/AnalyticsGate/AGR-OnPrem-Setups/wiki/Windows-Install-Errors)
