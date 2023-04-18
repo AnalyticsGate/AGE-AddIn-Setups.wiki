@@ -9,5 +9,6 @@
 
 ---
 **NOTE**
+
 Windows 64 bit versions are significantly better for performance and stability.
 ---
