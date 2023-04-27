@@ -8,7 +8,7 @@
 ![ExcelOptionsDialog](https://github.com/AnalyticsGate/AGE-AddIn-Setups/blob/main/images/ExcelOptionsDialog.png) &nbsp;
 
 7. In the combox further down, select "Excel AddIns" and click "Go".
-8. Check the "AnalayticsGate" checkbox and confirm all dialogs with "OK".
+8. Check the "AnalayticsGate_X64" or "AnalayticsGate_X86" checkbox and confirm all dialogs with "OK".
 
 ![ExcelAddIInDialog](https://github.com/AnalyticsGate/AGE-AddIn-Setups/blob/main/images/ExcelAddIInDialog.png) &nbsp;
 
