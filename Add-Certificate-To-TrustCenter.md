@@ -16,3 +16,5 @@ If this setting has been made, you must first install the certificate before ins
 6. In the next step, please select the second option to install the selected certificate at a location you have specified.
 
 7. Please select "Trusted manufacturers" and confirm with "OK".
+
+![AddCertificate](https://github.com/AnalyticsGate/AGE-AddIn-Setups/blob/main/images/AddCertificate.png)
