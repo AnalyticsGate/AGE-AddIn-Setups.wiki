@@ -1,4 +1,4 @@
-# To set up the Google Chrome browser for rendering and login in via the browser in AG
+# To set up the Google Chrome browser for rendering and login via the browser in AG
 
 **The following must be noted:**
 - The major version of Google Chome Browser must match the major version of ChomeDriver<br>
