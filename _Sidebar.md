@@ -17,3 +17,4 @@
 * [Add Certificate To TrustCenter](https://github.com/AnalyticsGate/AGE-AddIn-Setups/wiki/Add-Certificate-To-TrustCenter)
 * [Excel plugin starts with an error](https://github.com/AnalyticsGate/AGE-AddIn-Setups/wiki/Plugin-start-with-an-Error)
 * [Browser does not want to start when logging in or rendering](https://github.com/AnalyticsGate/AGE-AddIn-Setups/wiki/Plugin-Browser-Errors)
+* [Using the Google Chrome browser in AG](https://github.com/AnalyticsGate/AGE-AddIn-Setups/wiki/Using-the-Google-Chrome-browser-in-AG)
